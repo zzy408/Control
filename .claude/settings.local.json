@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:osqp.org)",
+      "Bash(ls /c/Users/zhuziyuan/anaconda3/Library/lib/*osqp* 2>/dev/null || echo \"Not found in standard location\")",
+      "Read(//c/Users/zhuziyuan/anaconda3/Library/lib/**)"
+    ]
+  }
+}
